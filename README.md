@@ -1,6 +1,5 @@
 # ESP32-S3 Wi-Fi Security Research Prototype
 A university-oriented embedded-systems project exploring Wi-Fi scanning, low-level frame handling, and communication between an ESP32-S3 and an external host. The firmware is written in C for Espressif's ESP-IDF and uses FreeRTOS tasks to coordinate its radio, display, input, and serial interfaces.
-![Prototype screenshot](Screenshot_2026-12-21_01-31-17.png)
 ## Project overview
 ![Project Screenshot](Screenshot_2026-12-21_01-31-17.png) 
 
