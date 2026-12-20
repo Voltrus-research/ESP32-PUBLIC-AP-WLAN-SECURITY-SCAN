@@ -2,6 +2,7 @@
 A university-oriented embedded-systems project exploring Wi-Fi scanning, low-level frame handling, and communication between an ESP32-S3 and an external host. The firmware is written in C for Espressif's ESP-IDF and uses FreeRTOS tasks to coordinate its radio, display, input, and serial interfaces.
 ## Project overview
 ![Project Screenshot](Screenshot_2026-12-21_01-31-17.png) 
+![Project GIF](e5717d04-97e3-4bf7-ae3e-e614d0eaafbf.gif)
 
 The firmware scans nearby access points and presents the results on a small OLED. A joystick provides a local menu, while a UART connection exchanges status and data with a separate host. The code combines ESP-IDF Wi-Fi and networking APIs with custom display rendering, GPIO input, and concurrent FreeRTOS tasks.
 **Important:** despite the repository name, this is not a passive-only scanner. The current source includes active Wi-Fi disconnection behavior and captures authentication-related material for transfer to the host. It can also accept a candidate passphrase from that host and attempt a connection. These capabilities can disrupt networks and expose sensitive data.
